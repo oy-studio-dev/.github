@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/oy-studio-dev/.github/main/profile/assets/logo-640.png" alt="OY Studio" width="320">
+<img src="https://raw.githubusercontent.com/oy-studio-dev/.github/main/profile/assets/intro.gif" alt="OY Studio - Ideas to Impact" width="320">
 
 **Ideas to Impact**
 
